@@ -1,16 +1,18 @@
-## Hi there 👋
+# 🔥 TVC Community
 
-<!--
-**tvc-community/tvc-community** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Lo punya ide, kita yang wujudin!** 💥
 
-Here are some ideas to get you started:
+## Layanan
+- 🛠️ **Jasa Buat Mod**: fitur, karakter, atau item sesuai request
+- 🎬 **Jasa Animasi & Iklan AI**: video cakep buat cerita dan jualanmu
+- 📤 **Upload Mod**: kirim mod buatanmu, kami upload ke komunitas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Kenapa TVC?
+- ✅ Bisa request
+- ✅ Harga bisa diobrolin
+- ✅ Fast respon
+
+## Kontak
+- 📲 [Chat Admin](https://wa.me/6288290338773)
+- 📢 [Saluran WhatsApp](https://whatsapp.com/channel/0029VbER9pFA2pLEd9rjyV2Z)
+- ☕ [Dukung via Saweria](https://saweria.co/Tvcteam)
